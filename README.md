@@ -109,13 +109,9 @@ The objective of this project is to analyze retail sales data and present key bu
 
 ## Executive Dashboard
 
-> *(Insert a screenshot of Page 1 here.)*
-
 ## Sales Analysis Dashboard
 
-> *(Insert a screenshot of Page 2 here.)*
 
----
 
 # 📁 Repository Structure
 
